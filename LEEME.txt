@@ -1,0 +1,104 @@
+===========================================
+ CÓMO PERSONALIZAR ESTA PÁGINA
+===========================================
+
+1) FOTOS
+   Pon tus fotos dentro de la carpeta:
+     assets/fotos/
+
+   Y nómbralas exactamente así:
+     1.jpeg
+     2.jpeg
+     3.jpeg
+     4.jpeg
+     5.jpeg
+
+   Si falta alguna, no pasa nada: se verá un recuadro rosa que dice
+   "Foto pendiente" en vez de romperse.
+
+   Si quieres usar más o menos fotos, o cambiar los nombres,
+   edita la sección "Carrusel de fotos" dentro de index.html
+   (busca <div class="carousel-track">) y agrega o quita líneas
+   <div class="carousel-slide"><img src="assets/fotos/TU_FOTO.jpg" ...></div>
+
+2) MÚSICA DE FONDO
+   Pon una canción (de preferencia .mp3) dentro de la carpeta:
+     assets/audio/
+
+   Y nómbrala exactamente:
+     fondo.mp3
+
+   Arriba a la derecha de la pantalla hay un botón con un ícono de nota
+   musical (🎵), junto al texto "Toca para reproducir una canción" y una
+   flechita (↘) que rebota señalándolo. Ambos desaparecen solos la
+   primera vez que Arely toca el botón. Al tocarlo empieza a sonar la
+   música; el ícono cambia a 🔇 para indicar que está sonando, y vuelve
+   a 🎵 si la pausa. Esto es necesario porque el iPhone no deja que
+   ninguna página reproduzca audio sola, sin que la persona toque algo
+   primero.
+
+   Mientras la música suena, se pausa sola automáticamente si Arely
+   reproduce cualquier video de la página, y vuelve a sonar en cuanto
+   ese video se pausa o termina (solo si ella la había activado antes).
+   No necesitas hacer nada más; esto ya está programado en js/main.js.
+
+3) VIDEOS
+   Pon tus videos dentro de la carpeta:
+     assets/videos/
+
+   Y nómbralos exactamente:
+     nosotros.mp4   → el video de ustedes dos (diapositiva 5)
+     guitarra.mp4   → el video tocando la canción (penúltima diapositiva)
+     sincero.mp4    → el video final donde hablas con total honestidad
+
+   Recomendaciones para que carguen rápido en el iPhone de Arely:
+   - Formato MP4 (H.264 o HEVC) — un video grabado con iPhone ya cumple esto.
+   - Si algún archivo pesa mucho (más de 150-200 MB), comprímelo antes de subirlo.
+     Puedes usar HandBrake (gratis, handbrake.fr) con un preset "Fast 1080p30".
+
+   LINK DE RESPALDO POR SI EL VIDEO NO CARGA:
+   Si algún video no se reproduce (por ejemplo, por el tamaño del archivo
+   o la conexión de Arely), en vez de la pantalla negra ahora aparece un
+   mensaje con un botón "Ver el video aquí". Para que ese botón funcione,
+   sube cada video a algún sitio (YouTube como "no listado", Google Drive,
+   WhatsApp, etc.) y pega el link ahí.
+
+   Abre index.html y busca estas dos líneas (son placeholders, debes
+   reemplazarlas por tus links reales):
+     href="PON-AQUI-TU-LINK-DE-LA-CANCION"
+     href="PON-AQUI-TU-LINK-DEL-VIDEO-SINCERO"
+
+4) TEXTOS
+   Casi todos los textos están directamente en index.html, en español,
+   dentro de etiquetas <h1>, <h2>, <p>. Puedes editarlos con el Bloc de notas
+   o con cualquier editor de texto.
+
+===========================================
+ CÓMO VERLA EN TU COMPUTADORA
+===========================================
+Simplemente haz doble clic en index.html y se abrirá en tu navegador.
+
+===========================================
+ CÓMO ENVIÁRSELA A ARELY (iPhone)
+===========================================
+Un iPhone no puede abrir bien una carpeta de archivos sueltos, así que
+necesitas subir esta carpeta a internet y mandarle un link. Dos opciones
+gratis y sin necesidad de saber programar:
+
+OPCIÓN A: Netlify Drop (la más rápida)
+  1. Entra a https://app.netlify.com/drop desde tu computadora.
+  2. Arrastra TODA la carpeta "Arely" (la que contiene index.html) a la página.
+  3. En unos segundos te dará un link (algo como https://nombre-al-azar.netlify.app).
+  4. Prueba el link tú mismo desde tu celular antes de enviarlo.
+  5. Envíale ese link a Arely (por WhatsApp, mensaje, donde prefieras).
+
+OPCIÓN B: GitHub Pages
+  1. Crea una cuenta en https://github.com (si no tienes una).
+  2. Crea un repositorio nuevo y sube todos los archivos de esta carpeta.
+  3. Ve a Settings > Pages, activa GitHub Pages en la rama "main".
+  4. En unos minutos te dará una URL tipo https://tuusuario.github.io/repo/
+  5. Pruébala en tu celular y luego envíasela a Arely.
+
+IMPORTANTE: Antes de enviar el link, ábrelo tú mismo en un iPhone (o en el
+modo "celular" de Chrome/Safari) para confirmar que los videos y las fotos
+cargan bien y que todo se ve como esperas.

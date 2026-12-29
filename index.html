@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>para Arely</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath d='M16 29C16 29 0 18.5 0 8.9 0 3.6 4.1 0 8.6 0c3 0 5.6 1.7 7.4 4.4C17.8 1.7 20.4 0 23.4 0 27.9 0 32 3.6 32 8.9 32 18.5 16 29 16 29Z' fill='%23e75480'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="heart-field" class="heart-field" aria-hidden="true"></div>
+
+<main class="slider" id="slider">
+  <div class="track" id="track">
+
+    <!-- 1. Portada -->
+    <section class="slide" data-slide="0">
+      <div class="slide-inner">
+        <p class="eyebrow">para ti</p>
+        <h1 class="title">Arely, antes que nada…<br>gracias por abrir esto.</h1>
+        <p class="subtitle">Quiero ser honesto contigo: todo esto es para pedirte, de corazón, una oportunidad más.</p>
+        <button class="btn btn-primary" id="start-btn" type="button">Comenzar</button>
+      </div>
+    </section>
+
+    <!-- 2. Honestidad -->
+    <section class="slide" data-slide="1">
+      <div class="slide-inner">
+        <p class="eyebrow">honestidad</p>
+        <h2 class="title title-sm">La verdad, sin excusas</h2>
+        <div class="reveal-lines" id="honesty-lines">
+          <p class="line">Cometí un error. Lo sé.</p>
+          <p class="line">Solo quiero ser honesto contigo, de frente, como mereces.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Otra oportunidad -->
+    <section class="slide" data-slide="2">
+      <div class="slide-inner">
+        <p class="eyebrow">con honestidad</p>
+        <h2 class="title title-sm">Quiero otra oportunidad</h2>
+        <p class="subtitle">
+          Sé que tomaste una decisión y la entiendo.<br>
+          Pero quiero ser honesto contigo: no quiero rendirme sin intentarlo de verdad.<br>
+          Te pido, con el corazón en la mano, una oportunidad más
+          para demostrarte que puedo hacer las cosas bien.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Carrusel de fotos -->
+    <section class="slide" data-slide="3">
+      <div class="slide-inner slide-inner-wide">
+        <p class="eyebrow">nosotros</p>
+        <h2 class="title title-sm">Momentos que guardo</h2>
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carousel-track">
+            <div class="carousel-slide"><img src="assets/fotos/1.jpeg" alt="Foto 1" loading="lazy" decoding="async" onerror="this.closest('.carousel-slide').classList.add('img-fallback')"></div>
+            <div class="carousel-slide"><img src="assets/fotos/2.jpeg" alt="Foto 2" loading="lazy" decoding="async" onerror="this.closest('.carousel-slide').classList.add('img-fallback')"></div>
+            <div class="carousel-slide"><img src="assets/fotos/3.jpeg" alt="Foto 3" loading="lazy" decoding="async" onerror="this.closest('.carousel-slide').classList.add('img-fallback')"></div>
+            <div class="carousel-slide"><img src="assets/fotos/4.jpeg" alt="Foto 4" loading="lazy" decoding="async" onerror="this.closest('.carousel-slide').classList.add('img-fallback')"></div>
+            <div class="carousel-slide"><img src="assets/fotos/5.jpeg" alt="Foto 5" loading="lazy" decoding="async" onerror="this.closest('.carousel-slide').classList.add('img-fallback')"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev" id="carousel-prev" type="button" aria-label="Foto anterior">‹</button>
+          <button class="carousel-arrow carousel-next" id="carousel-next" type="button" aria-label="Foto siguiente">›</button>
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6. Lo que siento -->
+    <section class="slide" data-slide="5">
+      <div class="slide-inner">
+        <div class="big-heart" aria-hidden="true">
+          <svg viewBox="0 0 32 29" width="72" height="66">
+            <path d="M16 29 C16 29 0 18.5 0 8.9 C0 3.6 4.1 0 8.6 0 C11.6 0 14.2 1.7 16 4.4 C17.8 1.7 20.4 0 23.4 0 C27.9 0 32 3.6 32 8.9 C32 18.5 16 29 16 29 Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <p class="eyebrow">lo que siento</p>
+        <h2 class="title title-sm">Cuánto te quiero</h2>
+        <p class="subtitle">
+          Quería que supieras, de verdad, lo mucho que te quiero
+          y lo agradecido que estoy por todo lo que vivimos.<br>
+          Rompi tu confianza y reconozco que es algo dificil de recuperar, solo pido otra oportunidad.
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. Penúltima: la canción -->
+    <section class="slide" data-slide="6">
+      <div class="slide-inner">
+        <p class="eyebrow">para cerrar</p>
+        <h2 class="title title-sm">Una canción que siempre quise dedicarte</h2>
+        <div class="video-wrap">
+          <video
+            id="song-video"
+            controls
+            playsinline
+            preload="metadata"
+            src="assets/videos/guitarra.mp4"
+            onerror="this.closest('.video-wrap').classList.add('video-error')">
+            Tu navegador no soporta video.
+          </video>
+          <div class="video-fallback" id="song-fallback">
+            <p>🎵 Parece que el video no quiso cargar aquí.</p>
+            <a class="fallback-link" href="https://drive.google.com/file/d/1bLaMlyEZaq6nJ3rhboHwVsmgNXwXBcEQ/view?usp=sharing" target="_blank" rel="noopener">Ver el video aquí</a>
+          </div>
+        </div>
+        <p class="subtitle">Te quiero, pase lo que pase.</p>
+      </div>
+    </section>
+
+    <!-- 8. Última: honestidad total -->
+    <section class="slide" data-slide="7">
+      <div class="slide-inner">
+        <p class="eyebrow">honestidad total</p>
+        <h2 class="title title-sm">Ojala que esto sirva como un primer paso para recuperarla.</h2>
+        <div class="video-wrap">
+          <video
+            id="honest-video"
+            controls
+            playsinline
+            preload="metadata"
+            src="assets/videos/sincero.mp4"
+            onerror="this.closest('.video-wrap').classList.add('video-error')">
+            Tu navegador no soporta video.
+          </video>
+          <div class="video-fallback" id="honest-fallback">
+            <p>🎙️ Parece que el video no quiso cargar aquí.</p>
+            <a class="fallback-link" href="https://drive.google.com/file/d/1OHLv_rbRbsDYdLSJi5Z5nGIMP-TXIDI5/view?usp=sharing" target="_blank" rel="noopener">Ver el video aquí</a>
+          </div>
+        </div>
+        <p class="subtitle">Gracias por llegar hasta aquí y por darme la oportunidad de decírtelo de frente.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <audio id="bg-music" src="assets/audio/cancion.mp3" loop preload="none"></audio>
+
+  <div class="music-control" id="music-control">
+    <span class="music-hint" id="music-hint">
+      <span class="music-text">Toca para reproducir una canción</span>
+      <span class="music-arrow" aria-hidden="true">↘</span>
+    </span>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Reproducir música">🎵</button>
+  </div>
+
+  <div class="bottom-bar" id="bottom-bar">
+    <button class="nav-arrow nav-prev" id="nav-prev" type="button" aria-label="Diapositiva anterior">‹</button>
+    <div class="progress-dots" id="progress-dots"></div>
+    <button class="nav-arrow nav-next" id="nav-next" type="button" aria-label="Diapositiva siguiente">›</button>
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
